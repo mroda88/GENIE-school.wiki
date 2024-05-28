@@ -7,3 +7,7 @@ There are a number of ways to have a working GENIE installation.
 The easiest way is for you to work on a machine with access to cvmfs. 
 If you have a CERN or Fermilab account, you definitely have access to such machines. 
 In that case simply following the instructions in [this wiki](https://github.com/mroda88/GENIE-school/wiki/Installing-GENIE-using-cvmfs).
+
+## Installing on Windows
+
+## Docker installation
