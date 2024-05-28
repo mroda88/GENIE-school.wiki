@@ -1,1 +1,9 @@
 Welcome to the GENIE-school wiki!
+
+How to install GENIE is well documented on the [official genie website](https://hep.ph.liv.ac.uk/~costasa/genie/get_started.html) and on the [manual](https://genie-docdb.pp.rl.ac.uk/cgi-bin/ShowDocument?docid=2). 
+Still, it can be a bit tedious, especially if you are not using a linux machine. 
+
+There are a number of ways to have a working GENIE installation. 
+The easiest way is for you to work on a machine with access to cvmfs. 
+If you have a CERN or Fermilab account, you definitely have access to such machines. 
+In that case simply following the instructions in 
