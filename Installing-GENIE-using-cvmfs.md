@@ -1,0 +1,1 @@
+# Installing GENIE on a machine with `cvmfs`
