@@ -13,6 +13,9 @@ If you are planning to install GENIE on your own machine, here is some guidance.
 If you have a linux machine, please refer to the [official genie website](https://hep.ph.liv.ac.uk/~costasa/genie/get_started.html).
 
 ## Installing on Windows
+Windows now offer the possibility of a linux-like interface based on Ubuntu. 
 
 
 ## Docker installation
+Last but not, least, there is the possibility to have a docker installation. 
+While this offer less flexibility and control, this is probably ok for the scope of the school. 
