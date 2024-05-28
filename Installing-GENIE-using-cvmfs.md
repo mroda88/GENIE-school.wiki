@@ -1,1 +1,19 @@
 # Installing GENIE on a machine with `cvmfs`
+
+## Dependencies
+If you are on a machine that has cvmfs, like the CERN or Fermilab clusters, installing the GENIE dependencies is very easy.
+Once you are in your working area, simply execute the following
+
+```bash
+source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
+setup dune_oslibs v1_0_0  ## not always necessary, it depends on the rest of the system but it does not hurt.
+setup root   v6_28_12 -q e26:p3915:prof
+setup lhapdf v6_5_4   -q e26:p3915:prof
+setup log4cpp v1_1_3e -q e26:prof
+```
+And that's it.
+
+## Configuring and building GENIE
+Once you have the dependencies, the instructions are the same as per the GENIE installation instruction from [the genie website](https://hep.ph.liv.ac.uk/~costasa/genie/get_started.html) at the section `Configuring and building GENIE`. 
+If you setup up LHAPDF as per these instructions (i.e. using v6), make sure that in your configuration script you `--disable-lhapdf5` and `--enable-lhapdf6`. 
+All the paths will be automatically discovered. 
