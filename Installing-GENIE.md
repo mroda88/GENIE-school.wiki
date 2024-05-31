@@ -35,7 +35,8 @@ or:
 Download GENIE:
 
 `git clone https://github.com/GENIE-MC/Generator.git`
-**Once every required library is installed:**
+
+**Once every required library is installed:** (replace /home/user/ with your directory and check where you libraries are located)
 
 ```
 export GENIE=/home/user/GENIE/Generator
