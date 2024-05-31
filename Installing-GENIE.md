@@ -82,6 +82,109 @@ gmake
 gmake install
 ```
 
+### PYTHIA6
+Use pre-made script in GENIE to install PHYTIA6
+
+`source Generator/src/scripts/build/ext/build_pythia6.sh`
+
+If there are some errors about Fortran77 missing:
+
+`sudo apt install gfortran`
+
+or:
+
+`sudo dnf install gcc-gfortran`
+
+### LHAPDF6
+Download source:
+
+`wget https://lhapdf.hepforge.org/downloads/?f=LHAPDF-6.5.4.tar.gz -O LHAPDF-6.5.4.tar.gz`
+
+Install:
+
+```
+tar xf LHAPDF-6.5.4.tar.gz
+cd LHAPDF-6.5.4
+./configure --prefix=/path/for/installation
+make
+make install
+```
+
+If python library cannot be found, you probably need to install python development version (Ubuntu):
+
+```
+sudo apt-get update
+sudo apt-get install python3-dev
+```
+
+or (Almalinux):
+```
+sudo dnf update
+sudo dnf install python3-devel
+```
+
+### log4cpp
+Install requirements (Ubuntu):
+
+```
+sudo apt update
+sudo apt install build-essential -y
+sudo apt install cmake g++ git -y
+```
+
+or (Almalinux):
+
+```
+sudo dnf groupinstall "Development Tools" -y
+sudo dnf install cmake gcc-c++ git -y
+```
+
+Then:
+
+```
+git clone https://github.com/orocos-toolchain/log4cpp.git
+cd log4cpp
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+```
+
+(Optional) Check installation:
+
+```
+ls /usr/local/lib | grep log4cpp
+ls /usr/local/include/log4cppg
+```
+
+### ROOT (with PHYTIA enabled)
+$PYTHIA6_DIR is the v6_428 directory created by build_pythia6.sh
+
+```
+git clone https://github.com/root-project/root.git
+cd root
+git checkout v6-30-00-patches
+mkdir build
+cd build
+cmake ../ \
+  -DPYTHIA6_DIR=$PYTHIA6_DIR \
+  -Dpythia6=ON \
+  -Dmathmore=ON \
+  -DCMAKE_INSTALL_PREFIX=../install
+  
+make -j$(nproc)
+make install
+source ../install/bin/thisroot.sh
+```
+
+### libxml2
+`sudo apt install libxml2-dev -y`
+
+### GNU Scientific Library (GSL)
+`sudo apt install libgsl-dev -y`
+
+
 ## Docker installation
 Last but not, least, there is the possibility to have a docker installation. 
 While this offer less flexibility and control, this is probably ok for the scope of the school. 
