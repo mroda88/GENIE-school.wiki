@@ -37,7 +37,7 @@ Download GENIE:
 `git clone https://github.com/GENIE-MC/Generator.git`
 **Once every required library is installed:**
 
-`
+'''
 export GENIE=/home/user/GENIE/Generator
 export LHAPDF=/home/user/GENIE/LHAPDF-6.5.4
 export PATH=$LHAPDF/bin:$PATH
@@ -79,7 +79,7 @@ cd $GENIE
 gmake
 
 gmake install
-`
+'''
 
 ## Docker installation
 Last but not, least, there is the possibility to have a docker installation. 
