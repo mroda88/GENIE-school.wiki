@@ -17,19 +17,26 @@ Windows now offer the possibility of a linux-like interface based on Ubuntu.
 
 ## Installing on Linux
 Before installing GENIE you need to install some libraries:
-- PHYTIA6
-- LHAPDF
-- log4cpp
-- ROOT
-- libxml2
-- GNU Scientific Library (GSL)
+* PHYTIA6
+* LHAPDF
+* log4cpp
+* ROOT
+* libxml2
+* GNU Scientific Library (GSL)
+
 Check if a library is already installed:
+
 `ldconfig -p | grep LIBRARY`
+
 or:
+
 `dnf list installed | grep LIBRARY`
+
 Download GENIE:
+
 `git clone https://github.com/GENIE-MC/Generator.git`
 **Once every required library is installed:**
+
 `
 export GENIE=/home/user/GENIE/Generator
 export LHAPDF=/home/user/GENIE/LHAPDF-6.5.4
@@ -70,6 +77,7 @@ cd $GENIE
   --with-log4cpp-lib=/usr/local/lib/ \
 
 gmake
+
 gmake install
 `
 
