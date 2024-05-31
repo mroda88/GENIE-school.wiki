@@ -20,5 +20,13 @@ And that's it.
 
 ## Configuring and building GENIE
 Once you have the dependencies, the instructions are the same as per the GENIE installation instruction from [the genie website](https://hep.ph.liv.ac.uk/~costasa/genie/get_started.html) at the section `Configuring and building GENIE`. 
+You can get GENIE directly from [GitHub](https://github.com/GENIE-MC/Generator)
+```bash
+git clone https://github.com/GENIE-MC/Generator.git
+cd Generator
+git checkout R-3_04_02 
+export GENIE=/path/to/genie/top/directory
+```
+
 If you setup up LHAPDF as per these instructions (i.e. using v6), make sure that in your configuration script you `--disable-lhapdf5` and `--enable-lhapdf6`. 
 All the paths will be automatically discovered. 
