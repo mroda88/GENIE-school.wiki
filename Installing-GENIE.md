@@ -71,6 +71,7 @@ gmake
 
 gmake install
 ```
+Please note that block where you specify the library and include directories (last part of the configure script) is optional as the library location should be discovered automatically by the configure script. 
 
 ### PYTHIA6
 Use pre-made script in GENIE to install PHYTIA6
