@@ -38,7 +38,7 @@ Download GENIE:
 
 **Once every required library is installed:** (replace /home/user/ with your directory and check where you libraries are located)
 
-```
+```bash
 export GENIE=/home/user/GENIE/Generator
 export LHAPDF=/home/user/GENIE/LHAPDF-6.5.4
 export PATH=$LHAPDF/bin:$PATH
@@ -52,23 +52,13 @@ export LD_LIBRARY_PATH=$GENIE_INSTALL_DIR/lib:$LD_LIBRARY_PATH
 cd $GENIE
 ./configure \
   --prefix=/home/user/GENIE_test/Generator/installation/ \
-  --disable-profiler \
-  --disable-validation-tools \
-  --disable-cernlib \
+  --disable-lhapdf5 \
   --enable-lhapdf6 \
-  --enable-flux-drivers \
-  --enable-geom-drivers \
-  --disable-doxygen \
   --enable-test \
-  --enable-mueloss \
-  --enable-dylibversion \
   --enable-t2k \
   --enable-fnal \
   --enable-atmo \
   --enable-nucleon-decay \
-  --disable-masterclass \
-  --disable-debug \
-  --with-optimiz-level=O2 \
   --with-pythia6-lib=/home/user/GENIE_test/PYTHIA_v6_428/lib/ \
   --with-lhapdf6-inc=/home/user/GENIE_test/LHAPDF-6.5.4/include/ \
   --with-lhapdf6-lib=/home/user/GENIE_test/LHAPDF-6.5.4/installation/lib/ \
