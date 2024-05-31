@@ -1,7 +1,11 @@
 # Installing GENIE on a machine with `cvmfs`
 
 ## Dependencies
-If you are on a machine that has cvmfs, like the CERN or Fermilab clusters, installing the GENIE dependencies is very easy.
+If you are on a machine that has cvmfs, like the CERN or Fermilab clusters, installing the GENIE dependencies is very easy. 
+Please note that this setup requires a CENTOS7 machine (it will not work on ALMA9). IF you are a lxplus user, just connect with
+```bash
+
+
 Once you are in your working area, simply execute the following
 
 ```bash
