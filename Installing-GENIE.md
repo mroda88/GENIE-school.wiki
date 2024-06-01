@@ -13,7 +13,9 @@ If you are planning to install GENIE on your own machine, here is some guidance.
 If you have a linux machine, please refer to the [official genie website](https://hep.ph.liv.ac.uk/~costasa/genie/get_started.html).
 
 ## Installing on Windows
-Windows now offer the possibility of a linux-like interface based on Ubuntu. 
+Windows now offer the possibility to run a Linux environment based on Ubuntu.   
+The steps to perform in order to install the Windows Subsystem for Linux (WSL) are described [here](https://github.com/giacomini/ebernburg2024/blob/main/guides/windows.md).  
+Then, open a WSL shell on your Windows machine and follow the instruction to install GENIE for Linux. 
 
 ## Installing on Linux
 Before installing GENIE you need to install some libraries:
