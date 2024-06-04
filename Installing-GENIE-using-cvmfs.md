@@ -32,7 +32,6 @@ If you setup up LHAPDF as per these instructions (i.e. using v6), make sure that
 All the paths will be automatically discovered (replace /home/user/ with your directory and check where you libraries are located).
 
 ```bash
-export GENIE=/home/user/GENIE/Generator
 cd $GENIE
 ./configure \
   --prefix=/home/user/GENIE_test/Generator/installation/ \
