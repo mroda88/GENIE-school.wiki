@@ -72,6 +72,7 @@ If python library cannot be found, you probably need to install python developme
 ```
 sudo apt-get update
 sudo apt-get install python3-dev
+sudo apt install python-is-python3
 ```
 
 or (Almalinux):
