@@ -52,3 +52,10 @@ gmake
 
 gmake install
 ```
+
+You can test the installation with (it will take hours to complete, just check that it is launched correctly):
+
+```
+cd Generator/installation/bin
+./gmkspl -p 14,-14 -t 1000260560 -n 1 -e 20
+```
