@@ -29,4 +29,22 @@ export GENIE=/path/to/genie/top/directory
 ```
 
 If you setup up LHAPDF as per these instructions (i.e. using v6), make sure that in your configuration script you `--disable-lhapdf5` and `--enable-lhapdf6`. 
-All the paths will be automatically discovered. 
+All the paths will be automatically discovered (replace /home/user/ with your directory and check where you libraries are located).
+
+```bash
+export GENIE=/home/user/GENIE/Generator
+cd $GENIE
+./configure \
+  --prefix=/home/user/GENIE_test/Generator/installation/ \
+  --disable-lhapdf5 \
+  --enable-lhapdf6 \
+  --enable-test \
+  --enable-t2k \
+  --enable-fnal \
+  --enable-atmo \
+  --enable-nucleon-decay \
+
+gmake
+
+gmake install
+```
