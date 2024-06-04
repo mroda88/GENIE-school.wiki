@@ -38,42 +38,6 @@ Download GENIE:
 
 `git clone https://github.com/GENIE-MC/Generator.git`
 
-**Once every required library is installed:** (replace /home/user/ with your directory and check where you libraries are located)
-
-```bash
-export GENIE=/home/user/GENIE/Generator
-export LHAPDF=/home/user/GENIE/LHAPDF-6.5.4
-export PATH=$LHAPDF/bin:$PATH
-export LD_LIBRARY_PATH=$LHAPDF/lib:$LD_LIBRARY_PATH
-export LHAPDF_DATA_PATH=$LHAPDF/share/LHAPDF
-export LD_LIBRARY_PATH=/home/user/GENIE/LHAPDF-6.5.4/installation/lib:$LD_LIBRARY_PATH
-export LD_LIBRARY_PATH=/home/user/GENIE/PYTHIA_v6_428/lib:$LD_LIBRARY_PATH
-export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
-export GENIE_INSTALL_DIR=/home/user/GENIE/Generator/installation/
-export LD_LIBRARY_PATH=$GENIE_INSTALL_DIR/lib:$LD_LIBRARY_PATH
-cd $GENIE
-./configure \
-  --prefix=/home/user/GENIE_test/Generator/installation/ \
-  --disable-lhapdf5 \
-  --enable-lhapdf6 \
-  --enable-test \
-  --enable-t2k \
-  --enable-fnal \
-  --enable-atmo \
-  --enable-nucleon-decay \
-  --with-pythia6-lib=/home/user/GENIE_test/PYTHIA_v6_428/lib/ \
-  --with-lhapdf6-inc=/home/user/GENIE_test/LHAPDF-6.5.4/include/ \
-  --with-lhapdf6-lib=/home/user/GENIE_test/LHAPDF-6.5.4/installation/lib/ \
-  --with-libxml2-inc=/usr/include/libxml2/ \
-  --with-libxml2-lib=/usr/lib/ \
-  --with-log4cpp-inc=/usr/local/include/log4cpp/ \
-  --with-log4cpp-lib=/usr/local/lib/ \
-
-gmake
-
-gmake install
-```
-Please note that block where you specify the library and include directories (last part of the configure script) is optional as the library location should be discovered automatically by the configure script. 
 
 ### PYTHIA6
 Use pre-made script in GENIE to install PHYTIA6
@@ -176,6 +140,46 @@ source ../install/bin/thisroot.sh
 
 ### GNU Scientific Library (GSL)
 `sudo apt install libgsl-dev -y`
+
+### GENIE
+
+**Once every required library is installed:** (replace /home/user/ with your directory and check where you libraries are located)
+
+```bash
+export GENIE=/home/user/GENIE/Generator
+export LHAPDF=/home/user/GENIE/LHAPDF-6.5.4
+export PATH=$LHAPDF/bin:$PATH
+export LD_LIBRARY_PATH=$LHAPDF/lib:$LD_LIBRARY_PATH
+export LHAPDF_DATA_PATH=$LHAPDF/share/LHAPDF
+export LD_LIBRARY_PATH=/home/user/GENIE/LHAPDF-6.5.4/installation/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=/home/user/GENIE/PYTHIA_v6_428/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+export GENIE_INSTALL_DIR=/home/user/GENIE/Generator/installation/
+export LD_LIBRARY_PATH=$GENIE_INSTALL_DIR/lib:$LD_LIBRARY_PATH
+cd $GENIE
+./configure \
+  --prefix=/home/user/GENIE_test/Generator/installation/ \
+  --disable-lhapdf5 \
+  --enable-lhapdf6 \
+  --enable-test \
+  --enable-t2k \
+  --enable-fnal \
+  --enable-atmo \
+  --enable-nucleon-decay \
+  --with-pythia6-lib=/home/user/GENIE_test/PYTHIA_v6_428/lib/ \
+  --with-lhapdf6-inc=/home/user/GENIE_test/LHAPDF-6.5.4/include/ \
+  --with-lhapdf6-lib=/home/user/GENIE_test/LHAPDF-6.5.4/installation/lib/ \
+  --with-libxml2-inc=/usr/include/libxml2/ \
+  --with-libxml2-lib=/usr/lib/ \
+  --with-log4cpp-inc=/usr/local/include/log4cpp/ \
+  --with-log4cpp-lib=/usr/local/lib/ \
+
+gmake
+
+gmake install
+```
+Please note that block where you specify the library and include directories (last part of the configure script) is optional as the library location should be discovered automatically by the configure script. 
+
 
 
 ## Docker installation
