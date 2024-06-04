@@ -180,6 +180,13 @@ gmake install
 ```
 Please note that block where you specify the library and include directories (last part of the configure script) is optional as the library location should be discovered automatically by the configure script. 
 
+You can test the installation with (it will take hours to complete, just check that it is launched correctly):
+
+```
+cd Generator/installation/bin
+./gmkspl -p 14,-14 -t 1000260560 -n 1 -e 20
+```
+
 
 
 ## Docker installation
