@@ -32,11 +32,6 @@ All the paths will be automatically discovered (replace /home/user/ with your di
 
 ```bash
 export GENIE=/home/user/GENIE/Generator
-export PATH=$LHAPDF/bin:$PATH
-export LD_LIBRARY_PATH=$LHAPDF/lib:$LD_LIBRARY_PATH
-export LHAPDF_DATA_PATH=$LHAPDF/share/LHAPDF
-export GENIE_INSTALL_DIR=/home/user/GENIE/Generator/installation/
-export LD_LIBRARY_PATH=$GENIE_INSTALL_DIR/lib:$LD_LIBRARY_PATH
 cd $GENIE
 ./configure \
   --prefix=/home/user/GENIE_test/Generator/installation/ \
@@ -56,6 +51,11 @@ gmake install
 You can test the installation with (it will take hours to complete, just check that it is launched correctly):
 
 ```
+export PATH=$LHAPDF/bin:$PATH
+export LD_LIBRARY_PATH=$LHAPDF/lib:$LD_LIBRARY_PATH
+export LHAPDF_DATA_PATH=$LHAPDF/share/LHAPDF
+export GENIE_INSTALL_DIR=/home/user/GENIE/Generator/installation/
+export LD_LIBRARY_PATH=$GENIE_INSTALL_DIR/lib:$LD_LIBRARY_PATH
 cd Generator/installation/bin
 ./gmkspl -p 14,-14 -t 1000260560 -n 1 -e 20
 ```
