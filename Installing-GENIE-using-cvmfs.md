@@ -34,7 +34,7 @@ All the paths will be automatically discovered (replace /home/user/ with your di
 export GENIE=/home/user/GENIE/Generator
 cd $GENIE
 ./configure \
-  --prefix=/home/user/GENIE_test/Generator/installation/ \
+  --prefix=/home/user/GENIE/Generator/installation/ \
   --disable-lhapdf5 \
   --enable-lhapdf6 \
   --enable-test \
@@ -52,8 +52,6 @@ You can test the installation with (it will take hours to complete, just check t
 
 ```
 export PATH=$LHAPDF/bin:$PATH
-export LD_LIBRARY_PATH=$LHAPDF/lib:$LD_LIBRARY_PATH
-export LHAPDF_DATA_PATH=$LHAPDF/share/LHAPDF
 export GENIE_INSTALL_DIR=/home/user/GENIE/Generator/installation/
 export LD_LIBRARY_PATH=$GENIE_INSTALL_DIR/lib:$LD_LIBRARY_PATH
 cd Generator/installation/bin
