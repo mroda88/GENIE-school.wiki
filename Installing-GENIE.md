@@ -159,7 +159,7 @@ export GENIE_INSTALL_DIR=/home/user/GENIE/Generator/installation/
 export LD_LIBRARY_PATH=$GENIE_INSTALL_DIR/lib:$LD_LIBRARY_PATH
 cd $GENIE
 ./configure \
-  --prefix=/home/user/GENIE_test/Generator/installation/ \
+  --prefix=/home/user/GENIE/Generator/installation/ \
   --disable-lhapdf5 \
   --enable-lhapdf6 \
   --enable-test \
@@ -179,7 +179,7 @@ gmake
 
 gmake install
 ```
-Please note that block where you specify the library and include directories (last part of the configure script) is optional as the library location should be discovered automatically by the configure script. 
+Please note that block where you specify the library and include directories (last part of the configure script) is optional as **the library location should be discovered automatically by the configure script**. 
 
 You can test the installation with (it will take hours to complete, just check that it is launched correctly):
 
