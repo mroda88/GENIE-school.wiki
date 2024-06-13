@@ -27,14 +27,15 @@ cd Generator
 git checkout R-3_04_02 
 ```
 
-If you setup up LHAPDF as per these instructions (i.e. using v6), make sure that in your configuration script you `--disable-lhapdf5` and `--enable-lhapdf6`. 
-All the paths will be automatically discovered (replace /home/user/ with your directory and check where you libraries are located).
+If you setup up LHAPDF as per these instructions (i.e. using v6), make sure that you add `--disable-lhapdf5` and `--enable-lhapdf6` in your configure command, as done below. 
+All the paths will be automatically discovered (replace /home/user/GENIE with your Generator directory and check where you libraries are located).
 
 ```bash
-export GENIE=/home/user/GENIE/Generator
+export GENIE=/home/user/GENIE/Generator  # replace with the correct path
+
 cd $GENIE
 ./configure \
-  --prefix=/home/user/GENIE/Generator/installation/ \
+  --prefix=$GENIE/installation/ \
   --disable-lhapdf5 \
   --enable-lhapdf6 \
   --enable-test \
