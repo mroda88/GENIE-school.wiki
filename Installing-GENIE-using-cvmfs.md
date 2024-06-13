@@ -27,8 +27,9 @@ cd Generator
 git checkout R-3_04_02 
 ```
 
-If you setup up LHAPDF as per these instructions (i.e. using v6), make sure that you add `--disable-lhapdf5` and `--enable-lhapdf6` in your configure command, as done below. 
-All the paths will be automatically discovered (replace /home/user/GENIE with your Generator directory and check where you libraries are located).
+If you setup up LHAPDF as per these instructions (i.e. using v6), make sure that you add `--disable-lhapdf5` and `--enable-lhapdf6` in your configure command, as done below.  
+Replace /home/user/GENIE with your Generator directory and check where you libraries are located.  
+All the paths will be automatically discovered.
 
 ```bash
 export GENIE=/home/user/GENIE/Generator  # replace with the correct path
@@ -44,7 +45,7 @@ cd $GENIE
   --enable-atmo \
   --enable-nucleon-decay \
 
-gmake
+gmake # for lxplus7 you can add the option -j
 
 gmake install
 ```
